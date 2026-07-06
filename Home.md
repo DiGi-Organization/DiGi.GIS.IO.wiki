@@ -2,6 +2,8 @@
 
 High-performance readers and writers for standard geospatial formats, including Shapefiles, GeoJSON, and raster files.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
