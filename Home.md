@@ -1,5 +1,3 @@
-# DiGi.GIS.IO Wiki
-
 High-performance readers and writers for standard geospatial formats, including Shapefiles, GeoJSON, and raster files.
 
 * **Target Framework:** `netstandard2.0`
